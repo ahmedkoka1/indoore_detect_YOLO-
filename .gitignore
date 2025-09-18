@@ -1,0 +1,45 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Ultralytics / YOLO training outputs
+/runs/
+/weights/
+/results/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Streamlit cache
+/.streamlit/
+
+# Colab files
+/content/
+/data_fixed.yaml
+
+# Model files you don't want to track
+*.pt
+*.onnx
+
+# Video outputs (optional)
+*.avi
+*.mp4
+*.mov
